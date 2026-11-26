@@ -1,0 +1,51 @@
+# ==== Book Downloader Automation ====
+
+# Downloaded books (auto-created at runtime)
+downloads/
+
+# SQLite database & WAL/SHM files (auto-created at runtime; keep db.py source)
+database/*.db
+database/*.db-wal
+database/*.db-shm
+database/*.db-journal
+*.sqlite
+*.sqlite3
+
+# Partial downloads & temp metadata
+*.part
+*.tmp
+
+# ==== Python ====
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# ==== Secrets / env ====
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# ==== IDE / OS ====
+.vscode/
+.idea/
+*.swp
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Logs
+*.log
+

@@ -1,0 +1,15 @@
+[theme]
+base = "light"
+primaryColor = "#2563eb"
+backgroundColor = "#ffffff"
+secondaryBackgroundColor = "#f8fafc"
+textColor = "#0f172a"
+
+[browser]
+gatherUsageStats = false
+
+[server]
+# Headless avoids Streamlit's first-run email prompt (which hangs non-interactive consoles).
+# start.bat opens the browser automatically once the server is ready.
+headless = true
+port = 8501
